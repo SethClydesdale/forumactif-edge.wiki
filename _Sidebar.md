@@ -1,0 +1,6 @@
+#### [Forumactif Edge Main](https://github.com/SethClydesdale/forumactif-edge/wiki)
+- [Installation](#)
+- [Uninstallation](#)
+- [Checking for updates](#)
+- [Help and technical support](#)
+- [Contributing](#)
