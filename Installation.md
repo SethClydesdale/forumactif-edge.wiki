@@ -4,9 +4,9 @@ Here we will walk you through installing Forumactif Edge. Please note that to in
 **Quick Navigation**
 
 1. [Backing up your personal files](#backing-up-your-personal-files)
-2. [Setting up the control panel](setting-up-the-control-panel)
-3. [Installing Forumactif Edge](installing-forumactif-edge)
-4. [Additional control panel tools](additional-control-panel-tools)
+2. [Setting up the control panel](#setting-up-the-control-panel)
+3. [Installing Forumactif Edge](#installing-forumactif-edge)
+4. [Additional control panel tools](#additional-control-panel-tools)
 
 ## Backing up your personal files
 Forumactif Edge starts fresh as to avoid errors in installation, so this means your current theme, templates, and JavaScripts will be lost. Before installing Forumactif Edge it's recommended that you backup the following content files on your computer in case you want to go back to your old theme or retrieve personal files for transfer into Forumactif Edge.
