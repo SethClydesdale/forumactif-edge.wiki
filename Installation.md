@@ -72,5 +72,5 @@ _*Not actual installation speed_
 Once the installation has completed two new actions are unlocked ; One is "Uninstallation" and the other is "Check for updates", install is also renamed to "Reinstall". For more information on these tools please click on the link that interests you.
 
 - [Reinstallation](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstallation)
-- [Uninstall](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstallation)
+- [Uninstallation](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstallation)
 - [Checking for updates](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
