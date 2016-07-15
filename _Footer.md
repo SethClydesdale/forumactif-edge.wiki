@@ -1,0 +1,1 @@
+[Home](https://github.com/SethClydesdale/forumactif-edge/wiki) • [Free Forums](http://www.forumotion.com/) • Created by [Seth Clydesdale](https://github.com/SethClydesdale) and managed by [the community](https://github.com/SethClydesdale/forumactif-edge/graphs/contributors)
