@@ -1,6 +1,6 @@
 #### [Forumactif Edge - Home](https://github.com/SethClydesdale/forumactif-edge/wiki)
 
-**Control Panel & Installation**
+**Installation & Control Panel**
 - [Installing](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
 - [Reinstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
 - [Uninstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
