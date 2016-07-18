@@ -1,4 +1,4 @@
-#### [Forumactif Edge - Home](https://github.com/SethClydesdale/forumactif-edge/wiki)
+### [Forumactif Edge - Home](https://github.com/SethClydesdale/forumactif-edge/wiki)
 
 ##### Control Panel & Installation
 - [Installing](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
