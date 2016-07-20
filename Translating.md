@@ -1,0 +1,41 @@
+Once Forumactif Edge has been installed, the ability to translate the contents of FAE becomes available.
+
+![](http://i35.servimg.com/u/f35/18/21/60/73/captur15.png)
+
+## General Use
+
+Forumactif Edge's default install language is English, so if you want to translate FAE to another language you can use this option to do so. To change the language of Forumactif Edge, choose your desired language from the drop down and click "Change language". A prompt will come up asking if you want to change the language of Forumactif Edge ; If you click "Ok" the translating process will begin, clicking "Cancel" will abort the translation.
+
+The translation process translates elements of Forumactif Edge only. The content translated is as follows : 
+
+- CSS
+- JavaScript
+- Images
+- Some modified templates
+
+## Why isn't X language available ?
+
+Forumactif Edge is managed by the community, so the abundance of translations depends on YOU. You can view all available translations for Forumactif Edge in the [lang folder](https://github.com/SethClydesdale/forumactif-edge/tree/master/lang). If you want, you can also contribute translations of your own ! If you'd like to help translate the contents of Forumactif Edge to another language, simply make a copy of [this file](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) and translate it to the language of your choice. Please however, read the following points : 
+
+You will see texts similar to this in the [English.js](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) file : 
+```javascript
+  css : {
+    offline : 'HORS LIGNE',
+    online : 'EN LIGNE'
+  },
+```
+
+1. To the left of the colon ( "offline" for example ) is the translation alias.
+2. To the right of the colon ( 'HORS LIGNE' for example ) is the translated text.
+
+Point number **2** is where you translate the texts for Forumactif Edge. DO NOT translate point number **1** because it is used to identify what the translation is for.
+
+Lastly when using apostrophes ( or single quotes : ' ) in your translation, be sure to escape them with the escape character : \
+
+So you get this : ``'It\'s'`` instead of this : ``'It's'``.
+
+We'll review your translation before sending it live, but please make sure to follow these rules as to avoid errors.
+
+
+## Images
+We use a few images in Forumactif Edge, so you will also need to translate them as well. You can download Forumactif Edge's PSD set [here](http://www.mediafire.com/download/a2e7sb4zgqkk9v6/Forumactif+Edge+PSDs+-+EN.zip). It mostly includes images with translatable text. If you need assistance with translating the images you can also [open an issue](https://github.com/SethClydesdale/forumactif-edge/issues/new) to request help. Please however, make sure to include the translations for each button.
