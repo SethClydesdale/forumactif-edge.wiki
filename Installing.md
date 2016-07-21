@@ -74,3 +74,4 @@ Once the installation has completed two new actions are unlocked ; One is "Unins
 - [Reinstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
 - [Uninstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
 - [Checking for updates](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
+- [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
