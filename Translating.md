@@ -15,7 +15,7 @@ The translation process translates elements of Forumactif Edge only. The content
 
 ## Why isn't X language available ?
 
-Forumactif Edge is managed by the community, so the abundance of translations depends on YOU. You can view all available translations for Forumactif Edge in the [lang folder](https://github.com/SethClydesdale/forumactif-edge/tree/master/lang). If you want, you can also contribute translations of your own ! If you'd like to help translate the contents of Forumactif Edge to another language, simply make a copy of [this file](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) and translate it to the language of your choice. Please however, read the following points : 
+Forumactif Edge is managed by the community, so the abundance of translations depends on YOU. You can view all available translations for Forumactif Edge in the [lang folder](https://github.com/SethClydesdale/forumactif-edge/tree/master/lang). If you want, you can also contribute translations of your own ! To do just that, simply make a copy of [this file](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) and translate it to the language of your choice. Please however, read the following points : 
 
 You will see texts similar to this in the [English.js](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) file : 
 ```javascript
