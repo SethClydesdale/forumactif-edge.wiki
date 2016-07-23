@@ -1,4 +1,4 @@
-Forumactif Edge is built by the community, so that means you can help improve this forum version as well ! There are a number of ways you can help contribute to Forumactif Edge, You can : 
+Forumactif Edge is built by the community, so that means you can help improve this forum version as well ! There are a number of ways you can help contribute to the Forumactif Edge project. You can : 
 
 1. Fork the repository and make + propose changes of your own.
 2. Help [**translate**](http://fmdesign.forumotion.com/t706-forumactif-edge-translations) Forumactif Edge into your language.
