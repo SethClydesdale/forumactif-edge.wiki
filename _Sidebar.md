@@ -7,6 +7,8 @@
 - [Checking for updates](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 - [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 
+**Community**
+- [Technical Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Technical-Support-and-Discussion)
+
 **NOT YET AVAILABLE**
-- [Help and technical support](https://github.com/SethClydesdale/forumactif-edge/wiki/Help-and-technical-support)
 - [Contributing](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
