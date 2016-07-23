@@ -15,7 +15,16 @@ The translation process translates elements of Forumactif Edge only. The content
 
 ## Why isn't X language available ?
 
-Forumactif Edge is managed by the community, so the abundance of translations depends on YOU. You can view all available translations for Forumactif Edge in the [lang folder](https://github.com/SethClydesdale/forumactif-edge/tree/master/lang). If you want, you can also contribute translations of your own ! To do just that, simply make a copy of [this file](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) and translate it to the language of your choice. Please however, read the following points : 
+Forumactif Edge is managed by the community, so the abundance of translations depends on YOU. You can view all available translations for Forumactif Edge in the [lang folder](https://github.com/SethClydesdale/forumactif-edge/tree/master/lang). If you want, you can also contribute translations of your own ! To do just that, please see the two methods of contributing below.
+
+### 1. Contributing on the Development Forum
+If you do not have a Github account, you can still contribute translations on the development forum ! To do that, please visit the translations section by clicking --> [**here**](http://fmdesign.forumotion.com/t706-forumactif-edge-translations). 
+
+Note : You will still need to [register an account](http://fmdesign.forumotion.com/register) on the forum.
+
+
+### 2. Contributing on Github
+If you have a Github account you can contribute directly to the repository. Simply make a copy of [this file](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) and translate it to the language of your choice. Please however, read the following points : 
 
 You will see texts similar to this in the [English.js](https://github.com/SethClydesdale/forumactif-edge/blob/master/lang/English.js) file : 
 ```javascript
@@ -37,5 +46,5 @@ So you get this : ``'It\'s'`` instead of this : ``'It's'``.
 We'll review your translation before sending it live, but please make sure to follow these rules as to avoid errors.
 
 
-## Images
+#### Translating Images
 We use a few images in Forumactif Edge, so you will also need to translate them as well. You can download Forumactif Edge's PSD set [here](http://www.mediafire.com/download/a2e7sb4zgqkk9v6/Forumactif+Edge+PSDs+-+EN.zip). It mostly includes images with translatable text. If you need assistance with translating the images you can also [open an issue](https://github.com/SethClydesdale/forumactif-edge/issues/new) to request help. Please however, make sure to include the translations for each button.
