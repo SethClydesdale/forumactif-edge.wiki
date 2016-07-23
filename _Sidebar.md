@@ -8,7 +8,7 @@
 - [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 
 **Community**
-- [Technical Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Technical-Support-and-Discussion)
+- [Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
 
 **NOT YET AVAILABLE**
 - [Contributing](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
