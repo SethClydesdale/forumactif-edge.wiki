@@ -1,5 +1,7 @@
 Here we will walk you through installing Forumactif Edge. Please note that to install FAE you MUST be logged into the foundation account on your forum, because the install requires founder-level access to the admin panel. If you're already logged into your founder account you're ready to go !
 
+Before proceeding, if you have any questions or concerns about installing Forumactif Edge, please know that we're willing to answer any questions you may have about the installation. To ask your question please leave a reply in --> [**this topic**](http://fmdesign.forumotion.com/t702-forumactif-edge-installation-questions#13928).
+
 
 **Quick Navigation**
 
