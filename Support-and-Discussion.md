@@ -17,4 +17,6 @@ Because Forumactif Edge is a heavily modified version of the phpbb3 templates, s
 
 
 ### Suggestions and Feedback
-If you have any suggestions, feedback, or bugs to report on Forumactif Edge please click --> [**here**](http://fmdesign.forumotion.com/t701-forumactif-edge-suggestions-and-feedback). We have a section dedicated to hearing your suggestions, feedback, and bug reports, and would love to hear what you have to say ! Since Forumactif Edge is built by the community, we **listen** to the community, so don't be afraid to tell us your suggestions and feedback ! Who knows ? Your ideas may just be implemented in the next release.
+If you have any suggestions, feedback, or bugs to report on Forumactif Edge please click --> [**here**](http://fmdesign.forumotion.com/t701-forumactif-edge-suggestions-and-feedback). We have a section dedicated to hearing your suggestions and feedback, and would love to hear what you have to say ! Since Forumactif Edge is built by the community, we **_listen_** to the community, so don't be afraid to tell us your suggestions and feedback ! 
+
+Who knows ? Your ideas may just be implemented in the next release.
