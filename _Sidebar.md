@@ -9,6 +9,4 @@
 
 **Community**
 - [Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
-
-**NOT YET AVAILABLE**
 - [Contributing](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
