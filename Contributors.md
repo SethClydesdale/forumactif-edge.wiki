@@ -1,4 +1,4 @@
-This page is a show of appreciation to those who have helped make this project what it is! Below is a list of people who contributed to the Forumactif Edge project, both on Github and the development forum.
+This page is a show of appreciation to those who have helped make this project what it is! Below you'll find a list of people who contributed to the Forumactif Edge project, both on Github and the development forum.
 
 Should your name be here? Let us know!
 
