@@ -1,1 +1,1 @@
-[Home](https://github.com/SethClydesdale/forumactif-edge/wiki) • [Free Forums](http://www.forumotion.com/) • Created by [Seth Clydesdale](https://github.com/SethClydesdale) and managed by [the community](https://github.com/SethClydesdale/forumactif-edge/graphs/contributors)
+[Home](https://github.com/SethClydesdale/forumactif-edge/wiki) • [Free Forums](http://www.forumotion.com/) • [Forumactif Edge Support](http://fmdesign.forumotion.com/t700-forumactif-edge-support) • [Submit Feedback](http://fmdesign.forumotion.com/t701-forumactif-edge-suggestions-and-feedback)
