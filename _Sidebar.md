@@ -10,3 +10,4 @@
 **Community**
 - [Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
 - [Contributing](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
+- [Contributors](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributors)
