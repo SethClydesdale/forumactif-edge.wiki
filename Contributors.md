@@ -24,3 +24,9 @@ Should your name be here? Let us know!
 
 **Greek**
 - [Luffy](http://fmdesign.forumotion.com/t710-forumactif-edge-greek-translation#14037)
+
+**Italian**
+- [Teo!](http://fmdesign.forumotion.com/t779-forumotion-edge-italian-translation-partial#15672)
+
+**Romanian**
+- [SSYT](http://fmdesign.forumotion.com/t751-forumactif-edge-romanian-translation-partial#14953)
