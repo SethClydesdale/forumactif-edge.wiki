@@ -4,7 +4,7 @@ Should your name be here? Let us know!
 
 
 ## Developers
-- [Seth Clydesdale](https://github.com/SethClydesdale) - Lead Developer
+- [Seth Clydesdale](https://github.com/SethClydesdale) - Founder of the Forumactif Edge Project
 
 
 ## Translators
