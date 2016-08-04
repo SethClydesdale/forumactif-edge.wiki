@@ -1,11 +1,12 @@
 #### [Forumactif Edge - Home](https://github.com/SethClydesdale/forumactif-edge/wiki)
 
-**Installation & Control Panel**
+**FAE Control Panel Guide**
 - [Installing](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
 - [Reinstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
 - [Uninstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
 - [Checking for updates](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 - [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
+- [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 
 **Community**
 - [Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
