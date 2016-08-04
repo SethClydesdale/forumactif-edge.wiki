@@ -10,7 +10,7 @@ Theme Management offers 4 different options to customize your theme. These optio
 
 3. **Minify stylesheet** allows you to choose if the imported theme should be minified or unminified. Minified themes take up less space, but are hard to edit. Make sure to choose "No" for this option if you want to edit the imported theme.
 
-4. **Right-to-left** allows you to change the text direction of the imported theme to RTL, if set to "Yes". This option is mainly [rtl scripts](https://en.wikipedia.org/wiki/Right-to-left).
+4. **Right-to-left** allows you to change the text direction of the imported theme to RTL, if set to "Yes". This option is mainly for [rtl scripts](https://en.wikipedia.org/wiki/Right-to-left).
 
 After you have made your selection, click the "Import theme" button to bring up the secondary confirmation. 
 
