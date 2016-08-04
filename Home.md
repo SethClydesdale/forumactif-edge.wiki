@@ -4,8 +4,10 @@ What is "Forumactif Edge" ? Forumactif Edge ( or FA Edge, FAE ) is a new modern 
 
 You should know that this project is not officially affiliated with Forumactif. This forum version is managed by the community, so it will constantly evolve based on **your** feedback.
 
-If you'd like to install Forumactif Edge you can find out more on our wiki by clicking the link below.
+If you'd like to install Forumactif Edge you can find out more by clicking the link below.
 - [**How to install Forumactif Edge**](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
+
+Not ready to install yet ? No problem ! Take a look around, check out the FAQ and previews below, or explore the links in the side panel to learn more about what Forumactif Edge has to offer !
 
 ## FAQ
 
@@ -22,9 +24,12 @@ If you'd like to install Forumactif Edge you can find out more on our wiki by cl
 **A :** Yes it's 100% free, no strings attached ! I wanted to create a modern and responsive theme forum Forumotion, because the current forum versions provided are dated and not mobile friendly. Forumactif Edge is the answer if you want a modern, mobile friendly design !
 
 ## Preview
-You can find a live preview on the development forum and an image preview of Forumactif Edge below.
+You can find various previews of the theme below. [Click here](http://fmdesign.forumotion.com/forum) if you'd like a live preview of Forumactif Edge.
 
-Forum : http://fmdesign.forumotion.com/forum
+**Mobile Preview :** Forumactif Edge is responsive, so that means it's mobile friendly ! Don't believe it ? Check Google's [Mobile-Friendly test](https://www.google.com/webmasters/tools/mobile-friendly/?url=fmdesign.forumotion.com%2Fforum) !
 
-Forumactif Edge Launches with a theme changer that allows your members to browse in the color of their choice !
+![](http://i35.servimg.com/u/f35/18/45/41/65/mobile10.png)
+
+**Feature Preview :** Forumactif Edge comes with a theme changer that allows your members to browse in the color of their choice, and to give your forum maximum space it docks widgets to a side panel !
+
 ![](http://i.imgur.com/rrAWjWL.gif)
