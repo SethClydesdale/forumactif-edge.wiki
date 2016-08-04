@@ -1,4 +1,4 @@
-What is the "FAE Control Panel" ? The FAE Control Panel allows you to manage many different options for Forumactif Edge, and is necessary for installing FAE. Once you have installed Forumactif Edge, many different options become available. Please consult the links below to learn more about the options offered by this control panel.
+What is the "FAE Control Panel" ? The FAE Control Panel allows you to manage many different options for Forumactif Edge, and is necessary for installing FAE. Once you have installed Forumactif Edge, these options will become available to you. Please consult the links below to learn more about the options offered by this control panel.
 
 - [Installing](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
 - [Reinstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
