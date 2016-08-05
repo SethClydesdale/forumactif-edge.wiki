@@ -1,3 +1,5 @@
+[<< Back to FAE Control Panel Guide](https://github.com/SethClydesdale/forumactif-edge/wiki/FAE-Control-Panel-Guide)
+
 Theme Management becomes available once Forumactif Edge has been installed. As its name suggests, the theme manager allows you to choose different themes and color presets for your default forum theme.
 
 ![](http://i35.servimg.com/u/f35/18/21/41/30/captur25.png)
