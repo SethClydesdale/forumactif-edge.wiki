@@ -1,3 +1,5 @@
+[<< Back to FAE Control Panel Guide](https://github.com/SethClydesdale/forumactif-edge/wiki/FAE-Control-Panel-Guide)
+
 Once Forumactif Edge has been installed, the ability to translate the contents of FAE becomes available.
 
 ![](http://i35.servimg.com/u/f35/18/21/60/73/captur15.png)
