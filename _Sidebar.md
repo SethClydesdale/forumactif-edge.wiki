@@ -12,3 +12,4 @@
 - [Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
 - [How to Contribute](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
 - [Contributors](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributors)
+- [FAQ](https://github.com/SethClydesdale/forumactif-edge/wiki/Frequently-Asked-Questions)
