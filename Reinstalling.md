@@ -1,3 +1,5 @@
+[<< Back to FAE Control Panel Guide](https://github.com/SethClydesdale/forumactif-edge/wiki/FAE-Control-Panel-Guide)
+
 Once Forumactif Edge has been installed, the ability to reinstall will become available.
 
 ![](http://i35.servimg.com/u/f35/18/21/60/73/captur10.png)
