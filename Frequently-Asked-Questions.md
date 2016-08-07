@@ -25,3 +25,9 @@
 > **Q : Can I remove the links "Forumactif Edge vX.X.X" and "Submit Feedback" from the footer ?**
 
 **A :** Yes, you're free to modify this theme as you see fit ! However, keeping a link to this repository in your footer helps support this project and shows courtesy to the developers. It is your choice if you want to support our work or not. :wink:
+
+***
+
+> **Q : Why does the FAE Control Panel say I have to log in to my Admin Panel before I can use it ? Is it trying to steal my password ?**
+
+**A :** No, Forumactif Edge will NOT steal your password. This error message only occurs on forums with the security option "Confirm password to administration access" enabled. If you have not logged into your admin panel, this message will appear. It asks you to log in, because the FAE Control Panel needs access to the Admin Panel, otherwise it cannot install, uninstall, update, or do anything for that matter.
