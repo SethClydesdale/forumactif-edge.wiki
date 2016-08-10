@@ -1,33 +1,39 @@
-> **Q : Is the installation safe ? Does it collect any data ?**
+**Q : Is the installation safe ? Does it collect any data ?**
 
 **A :** Yes the installation is safe, there's nothing to worry about ! Forumactif Edge collects no data during or after the installation. We're completely transparent, if you have any doubts feel free to review our source code or [contact us](http://fmdesign.forumotion.com/t702-forumactif-edge-installation-questions#13928) to answer your questions !
 
 ***
 
-> **Q : Why isn't Forumactif Edge in my language ?**
+**Q : Why isn't Forumactif Edge in my language ?**
 
 **A :** I don't know every language since I'm only one person, as such I allow members of Forumactif Edge to submit translations. If a translation is not available for your language please [click here](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating) to learn how to submit one.
 
 ***
 
-> **Q : Is Forumactif Edge an official project of Forumotion ?**
+**Q : Is Forumactif Edge an official project of Forumotion ?**
 
 **A :** No, we are not officially affiliated with Forumactif or their parent company. Forumactif Edge is built by the community of Forumotion ! 
 
 ***
 
-> **Q : Is this theme REALLY free ?**
+**Q : Is this theme REALLY free ?**
 
 **A :** Yes it's 100% free, no strings attached ! I wanted to create a modern and responsive theme for Forumotion, because the current forum versions provided are dated and not mobile friendly. Forumactif Edge is the answer if you want a modern, mobile friendly design !
 
 ***
 
-> **Q : Why does the FAE Control Panel say I have to log in to my Admin Panel before I can use it ? Is it trying to steal my password ?**
+**Q : Why does the FAE Control Panel say I have to log in to my Admin Panel before I can use it ? Is it trying to steal my password ?**
 
 **A :** No, Forumactif Edge will NOT steal your password. This error message only occurs on forums with the security option "Confirm password to administration access" enabled. If you have not logged into your admin panel, this message will appear. It asks you to log in, because the FAE Control Panel needs access to the Admin Panel, otherwise it cannot install, uninstall, update, or do anything for that matter.
 
 ***
 
-> **Q : Can I remove the links "Forumactif Edge vX.X.X" and "Submit Feedback" from the footer ?**
+**Q : Can I remove the links "Forumactif Edge vX.X.X" and "Submit Feedback" from the footer ?**
 
 **A :** Yes, you're free to modify this theme as you see fit ! However, keeping a link to this repository in your footer helps support this project and shows courtesy to the developers. It is your choice if you want to support our work or not. :wink:
+
+***
+
+**Q : Is there only one theme for Forumactif Edge ?**
+
+**A :** No, Forumactif Edge has both a dark and light theme, PLUS 36 different primary colors that you can choose from. You can easily change the forum theme via [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management) !
