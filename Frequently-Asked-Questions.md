@@ -37,3 +37,9 @@
 **Q : Is there only one theme for Forumactif Edge ?**
 
 **A :** No, Forumactif Edge has both a dark and light theme, PLUS 36 different primary colors that you can choose from. You can easily change the forum theme via [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management) !
+
+***
+
+**Q : Why is the founder the only person allowed to use the control panel ?**
+
+**A :** Forumactif only allows the forum Founder to edit the forum templates, so this can pose a major problem if a normal admin tried to install Forumactif Edge ; only a portion of it would be installed.
