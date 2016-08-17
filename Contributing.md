@@ -1,3 +1,5 @@
+[<< Back to home](https://github.com/SethClydesdale/forumactif-edge/wiki)
+
 Forumactif Edge is built by the community, so that means you can help improve and support this project as well ! There are a number of ways you can help contribute to the Forumactif Edge project. 
 
 **You can :**
