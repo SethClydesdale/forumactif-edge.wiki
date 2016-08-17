@@ -1,3 +1,5 @@
+[<< Back to home](https://github.com/SethClydesdale/forumactif-edge/wiki)
+
 Forumactif Edge is not officially a forum version of Forumotion, as such you wont find reliable support for it on Forumotion's official support forums. If you have any problems, questions, or doubts about Forumactif Edge, please visit the section dedicated to its development on FM Design by clicking --> [**here**](http://fmdesign.forumotion.com/f30-forumactif-edge). Please also see some of the links below for unique support, questions, or discussions. 
 
 
