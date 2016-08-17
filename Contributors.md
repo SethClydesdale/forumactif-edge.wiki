@@ -1,3 +1,5 @@
+[<< Back to home](https://github.com/SethClydesdale/forumactif-edge/wiki)
+
 This page is a show of appreciation to those who have helped make this project what it is! Below you'll find a list of people who contributed to the Forumactif Edge project, both on Github and the development forum.
 
 Should your name be here? Let us know!
@@ -11,6 +13,8 @@ Should your name be here? Let us know!
 
 **Arabic**
 - [omarpop23](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#14583)
+- [Michael_vx](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#16746)
+- [Gin NeOs](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#15919)
 
 **Dutch**
 - [Samantha](http://fmdesign.forumotion.com/t738-forumactif-edge-dutch-translation#14469)
@@ -24,6 +28,9 @@ Should your name be here? Let us know!
 
 **Greek**
 - [Luffy](http://fmdesign.forumotion.com/t710-forumactif-edge-greek-translation#14037)
+
+**Hebrew**
+- [Valoish](http://fmdesign.forumotion.com/t915-forumactif-edge-hebrew-translation-partial#18318)
 
 **Italian**
 - [Teo!](http://fmdesign.forumotion.com/t779-forumotion-edge-italian-translation-partial#15672)
