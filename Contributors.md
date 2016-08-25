@@ -20,7 +20,7 @@ Should your name be here? Let us know!
 - [Samantha](http://fmdesign.forumotion.com/t738-forumactif-edge-dutch-translation#14469)
 
 **French**
-- [Seth Clydesdale](https://github.com/SethClydesdale)
+- [DDril](http://fmdesign.forumotion.com/t960-forumactif-edge-french-translation#19376)
 
 **German**
 - [Bigtuber](http://fmdesign.forumotion.com/t729-forumactif-edge-german-translation#14318)
@@ -37,3 +37,6 @@ Should your name be here? Let us know!
 
 **Romanian**
 - [SSYT](http://fmdesign.forumotion.com/t751-forumactif-edge-romanian-translation-partial#14953)
+
+**Vietnamese**
+- [Lorem](http://fmdesign.forumotion.com/t988-forumactif-edge-vietnamese-translation#19997)
