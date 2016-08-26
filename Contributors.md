@@ -19,6 +19,9 @@ Should your name be here? Let us know!
 **Dutch**
 - [Samantha](http://fmdesign.forumotion.com/t738-forumactif-edge-dutch-translation#14469)
 
+**Filipino**
+[Wilson](http://fmdesign.forumotion.com/t990-forumactif-edge-filipino-translation#20084)
+
 **French**
 - [DDril](http://fmdesign.forumotion.com/t960-forumactif-edge-french-translation#19376)
 
