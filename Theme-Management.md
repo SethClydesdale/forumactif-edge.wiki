@@ -8,7 +8,7 @@ Theme Management offers 4 different options to customize your theme. These optio
 
 1. **Select a theme** allows you to select different themes for Forumactif Edge. The current themes available are "Edge Default" and "Edge Dark".
 
-2. **Select a color** allows you to customize the primary color for the selected theme. You can currently choose from **36** different colors.
+2. **Select a color** allows you to customize the primary color for the selected theme. You can currently choose from **100+** different colors.
 
 3. **Minify stylesheet** allows you to choose if the imported theme should be minified or unminified. Minified themes take up less space, but are hard to edit. Make sure to choose "No" for this option if you want to edit the imported theme.
 
