@@ -7,6 +7,7 @@ What is the "FAE Control Panel" ? The FAE Control Panel allows you to manage man
 - [What does "Uninstall" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
 - [What does "Check for updates" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 - [What does "Change language" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
+- [What is "General Settings" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
 - [What is "Theme Management" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 
 Got a question that's not answered here ? Let us know on the [support forum](http://fmdesign.forumotion.com/t700-forumactif-edge-support#13923) !
