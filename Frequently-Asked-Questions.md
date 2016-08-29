@@ -38,7 +38,7 @@
 
 **Q : Is there only one theme for Forumactif Edge ?**
 
-**A :** No, Forumactif Edge has both a dark and light theme, PLUS 36 different primary colors that you can choose from. You can easily change the forum theme via [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management) !
+**A :** No, Forumactif Edge has both a dark and light theme, PLUS 100+ different primary colors that you can choose from. You can easily change the forum theme via [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management) !
 
 ***
 
