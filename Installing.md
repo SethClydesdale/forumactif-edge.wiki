@@ -73,7 +73,7 @@ _*Not actual installation speed_
 
 ## Additional Control Panel Tools
 
-Once the installation has completed two new actions are unlocked ; One is "Uninstallation" and the other is "Check for updates", install is also renamed to "Reinstall". For more information on these tools please click on the link that interests you.
+Once the installation has completed, the full functionality of the FAE Control Panel will be available. For more information on the tools offered by the Control Panel, click on the link that interests you below.
 
 - [Reinstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
 - [Uninstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
