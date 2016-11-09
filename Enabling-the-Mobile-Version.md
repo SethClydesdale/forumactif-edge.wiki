@@ -1,4 +1,4 @@
-This article will walk you through enabling the default mobile version provided by Forumotion. By default, this mobile version is disabled on Forumactif Edge, because Edge was designed with mobile in mind ; one website version for all devices. Because of this, the default mobile version is not functional without first making modifications.
+This page will walk you through enabling the default mobile version provided by Forumotion. By default, this mobile version is disabled on Forumactif Edge, because Edge was designed with mobile in mind ; one website version for all devices. Because of this, the default mobile version is not functional without first making modifications.
 
 ## Enabling the Mobile Version
 To enable the mobile version provided by Forumotion, go to **Admin Panel > Display > Templates > Mobile version** and open the **overall_header** template.
