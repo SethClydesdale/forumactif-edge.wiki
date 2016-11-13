@@ -35,6 +35,9 @@ Should your name be here? Let us know!
 **Hebrew**
 - [Valoish](http://fmdesign.forumotion.com/t915-forumactif-edge-hebrew-translation-partial#18318)
 
+**Hungarian**
+- [mimóza](http://fmdesign.forumotion.com/t1058-forumactif-edge-hungarian-translation#22398)
+
 **Italian**
 - [Teo!](http://fmdesign.forumotion.com/t779-forumotion-edge-italian-translation-partial#15672)
 
