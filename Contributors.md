@@ -42,6 +42,9 @@ Should your name be here? Let us know!
 **Italian**
 - [Teo!](http://fmdesign.forumotion.com/t779-forumotion-edge-italian-translation-partial#15672)
 
+**Portuguese**
+- [Harleen](http://fmdesign.forumotion.com/t1141-forumactif-edge-portuguese-translation-brazilian#27123)
+
 **Romanian**
 - [SSYT](http://fmdesign.forumotion.com/t751-forumactif-edge-romanian-translation-partial#14953)
 
