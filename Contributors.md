@@ -15,6 +15,7 @@ Should your name be here? Let us know!
 - [omarpop23](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#14583)
 - [Michael_vx](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#16746)
 - [Gin NeOs](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#15919)
+- [amghidh](http://fmdesign.forumotion.com/t740p25-forumactif-edge-arabic-translation#27920)
 
 **Dutch**
 - [Samantha](http://fmdesign.forumotion.com/t738-forumactif-edge-dutch-translation#14469)
