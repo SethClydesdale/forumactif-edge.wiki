@@ -6,7 +6,7 @@ Should your name be here? Let us know!
 
 
 ## Developers
-- [Seth Clydesdale](https://github.com/SethClydesdale) aka "Ange Tuteur" - Founder of the Forumactif Edge Project
+- [Seth Clydesdale](https://github.com/SethClydesdale) aka "Ange Tuteur" - Founder of the Forumactif Edge Project (inactive)
 
 
 ## Translators
