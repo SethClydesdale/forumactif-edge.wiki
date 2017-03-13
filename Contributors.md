@@ -49,5 +49,8 @@ Should your name be here? Let us know!
 **Romanian**
 - [SSYT](http://fmdesign.forumotion.com/t751-forumactif-edge-romanian-translation-partial#14953)
 
+**Spanish**
+- [Laura](http://fmdesign.forumotion.com/t1287-forumactif-edge-spanish-translation#29673)
+
 **Vietnamese**
 - [Lorem](http://fmdesign.forumotion.com/t988-forumactif-edge-vietnamese-translation#19997)
