@@ -8,7 +8,7 @@
 
 **Q : Why isn't Forumactif Edge in my language ?**
 
-**A :** I don't know every language since I'm only one person, as such I allow members of Forumactif Edge to submit translations. If a translation is not available for your language please [click here](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating) to learn how to submit one.
+**A :** Translations are submitted by the community -- people like yourself who are reading this right now -- which means if Forumactif Edge is not available in your language, you can help us translate it !  If a translation is not yet available for your language please [click here](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating) to learn how to submit one.
 
 ***
 
@@ -20,7 +20,7 @@
 
 **Q : Is this theme REALLY free ?**
 
-**A :** Yes it's 100% free, no strings attached ! I wanted to create a modern and responsive theme for Forumotion, because the current forum versions provided are dated and not mobile friendly. Forumactif Edge is the answer if you want a modern, mobile friendly design !
+**A :** Yes it's 100% free, no strings attached ! Seth -- the founder of the FAE Project -- wanted to create a modern and responsive theme for Forumotion, because the current forum versions provided are dated and not mobile friendly. Forumactif Edge is the answer if you want a modern, mobile friendly design !
 
 ***
 
