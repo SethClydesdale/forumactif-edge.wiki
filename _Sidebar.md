@@ -14,3 +14,7 @@
 - [How to Contribute](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
 - [Contributors](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributors)
 - [FAQ](https://github.com/SethClydesdale/forumactif-edge/wiki/Frequently-Asked-Questions)
+
+**Other**
+- [Features](https://github.com/SethClydesdale/forumactif-edge/wiki/Features)
+- [Themes](https://github.com/SethClydesdale/forumactif-edge/wiki/Themes)
