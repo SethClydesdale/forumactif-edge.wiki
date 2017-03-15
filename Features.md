@@ -51,3 +51,8 @@ Our image resizer quickly resizes large images to keep your forum nice and tidy.
 
 #### Thanks Message
 When the author thanks a post, a message will automatically be displayed on that very post for everyone to see who gave the best answer.
+
+***
+
+#### Active Navigation
+Draws a line on the currently active navigation item, so you know what page you're on!
