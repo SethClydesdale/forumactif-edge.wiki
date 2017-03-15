@@ -16,5 +16,6 @@
 - [FAQ](https://github.com/SethClydesdale/forumactif-edge/wiki/Frequently-Asked-Questions)
 
 **Other**
+- [Website](https://sethclydesdale.github.io/forumactif-edge/)
 - [Features](https://github.com/SethClydesdale/forumactif-edge/wiki/Features)
 - [Themes](https://github.com/SethClydesdale/forumactif-edge/wiki/Themes)
