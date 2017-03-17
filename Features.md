@@ -19,7 +19,7 @@ Change the theme on the fly with our theme selector, that allows your members to
 
 ***
 
-#### Dark Mode (Coming in v1.2.0)
+#### Dark Mode
 Turn the lights off for some late night browsing, and make things easier on your eyes. Dark Mode gives your members the power to change the lightness of the forum!
 
 ***
@@ -34,7 +34,7 @@ Posts are colored based on the usergroup a member belongs to, making it easier t
 
 ***
 
-#### Copy Code (Coming in v1.2.0)
+#### Copy Code
 Just click the "Copy Code" button on the codebox and you're done, the code is copied! Perfect for programming-oriented forums.
 
 ***
