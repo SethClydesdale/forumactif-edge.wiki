@@ -8,6 +8,7 @@
 - [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 - [General Settings](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
 - [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
+- [Plugin Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
 
 **Community**
 - [Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
