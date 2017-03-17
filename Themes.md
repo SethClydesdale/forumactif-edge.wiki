@@ -13,7 +13,7 @@ Click the links below to preview both themes.
 ## Hundreds of Different Colors
 Choose from hundreds of different colors or create your own. 
 
-Forumactif Edge allows you to choose from a huge list of colors for both the Dark and Light themes, giving you hundreds of different combinations, you can even create your own custom theme color! (coming in v1.2.0)
+Forumactif Edge allows you to choose from a huge list of colors for both the Dark and Light themes, giving you hundreds of different combinations. If none of the existing colors appeal to you, you can create your own custom theme color instead!
 
 You can see the full list of colors here : [FAE Theme Colors](https://i58.servimg.com/u/f58/18/21/41/30/screen10.png)
 
