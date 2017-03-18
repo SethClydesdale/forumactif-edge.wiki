@@ -1,3 +1,5 @@
+[<< Back to FAE Control Panel Guide](https://github.com/SethClydesdale/forumactif-edge/wiki/FAE-Control-Panel-Guide)
+
 Plugin Management becomes available once Forumactif Edge has been installed. This section allows you to modify the settings for some of the core-plugins for Forumactif Edge, such as the Theme Selector and Quick Navigation.
 
 ![](https://i58.servimg.com/u/f58/18/21/41/30/plugin10.png)
