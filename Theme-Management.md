@@ -6,7 +6,7 @@ Theme Management becomes available once Forumactif Edge has been installed. As i
 
 Theme Management offers 4 different options to customize your theme. These options are : 
 
-1. **Select a theme** allows you to select different themes for Forumactif Edge. The current themes available are "Edge Default" and "Edge Dark".
+1. **Select a theme** allows you to select different themes for Forumactif Edge. The current themes available are "Edge Default" and "Edge Dark". See [this page](https://github.com/SethClydesdale/forumactif-edge/wiki/Themes) for a more in depth look at Forumactif Edge's different themes.
 
 2. **Select a color** allows you to customize the primary color for the selected theme. You can choose from **100+** different colors, or create your own color with the "Custom color" option.
 
