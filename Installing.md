@@ -73,7 +73,7 @@ _*Not actual installation speed_
 
 ## Additional Control Panel Tools
 
-Once the installation has completed, the full functionality of the FAE Control Panel will be available. For more information on the tools offered by the Control Panel, click on the link that interests you below.
+Once the installation has completed, the full functionality of the FAE Control Panel will be available. For more information on the tools offered by the Control Panel, visit [the guide](https://github.com/SethClydesdale/forumactif-edge/wiki/FAE-Control-Panel-Guide) or click on the link that interests you below.
 
 - [Reinstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
 - [Uninstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
@@ -81,3 +81,4 @@ Once the installation has completed, the full functionality of the FAE Control P
 - [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 - [General Settings](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
 - [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
+- [Plugin Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
