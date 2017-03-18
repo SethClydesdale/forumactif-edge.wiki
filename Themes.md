@@ -1,3 +1,5 @@
+[<< Back to home](https://github.com/SethClydesdale/forumactif-edge/wiki)
+
 Forumactif Edge provides you with both a dark and light theme, along with a plethora of colors to choose from, giving you the ability to truly personalize your forum. This page showcases Forumactif Edge's themes and their features, if you need help with theme management please see [this page](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management).
 
 ## Light and Dark
