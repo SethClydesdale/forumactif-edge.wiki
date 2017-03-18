@@ -10,5 +10,6 @@ What is the "FAE Control Panel" ? The FAE Control Panel allows you to manage man
 - [What is "General Settings" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
 - [What is "Theme Management" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 - [What is "Plugin Management" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
+- [What is this "Maintenance" message for ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
 
 Got a question that's not answered here ? Let us know on the [support forum](http://fmdesign.forumotion.com/t700-forumactif-edge-support#13923) !
