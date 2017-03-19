@@ -1,6 +1,10 @@
 [<< Back to Home](https://github.com/SethClydesdale/forumactif-edge/wiki)
 
-What is the "FAE Control Panel" ? The FAE Control Panel allows you to manage many different options for Forumactif Edge, and is necessary for installing Forumactif Edge. Once you have installed Forumactif Edge, these options will become available to you. Please consult the links below to learn more about the options offered by this control panel.
+![](https://i58.servimg.com/u/f58/18/21/41/30/captur15.png)
+
+What is the "Forumactif Edge Control Panel" ? ( FAE CP for short ) The FAE Control Panel allows you to manage many different options for Forumactif Edge, and is necessary for installing it. Once you have installed Forumactif Edge, a new section called "Configuration" will become available to you. This section contains buttons which take you to different sub-sections when clicked. These sub-sections allow you to change settings and personalize Forumactif Edge, so it's recommended that you explore each one to get the most out of this theme.
+
+To learn more about the FAE Control Panel's features, please click any of the links below that interest you.
 
 - [What does "Install" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
 - [What does "Reinstall" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
@@ -8,6 +12,7 @@ What is the "FAE Control Panel" ? The FAE Control Panel allows you to manage man
 - [What does "Check for updates" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 - [What does "Change language" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 - [What is "General Settings" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
+- [What is "Colors" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Colors)
 - [What is "Theme Management" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 - [What is "Plugin Management" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
 - [What is this "Maintenance" message for ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
