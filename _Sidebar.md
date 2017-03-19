@@ -7,6 +7,7 @@
 - [Checking for updates](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 - [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 - [General Settings](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
+- [Colors](https://github.com/SethClydesdale/forumactif-edge/wiki/Colors)
 - [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 - [Plugin Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
 
