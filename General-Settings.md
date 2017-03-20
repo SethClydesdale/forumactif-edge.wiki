@@ -2,7 +2,7 @@
 
 General Settings becomes available once Forumactif Edge has been installed. This section allows you to modify the general settings of Forumactif Edge, such as the forum width, navbar position, and more.
 
-![](https://i58.servimg.com/u/f58/18/21/41/30/captur14.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur14.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur14.png)
 
 General Settings currently offers 4 different options for modifying your forum. The options are as follows : 
 
