@@ -2,7 +2,7 @@
 
 Plugin Management becomes available once Forumactif Edge has been installed. This section allows you to modify the settings for some of the core-plugins for Forumactif Edge, such as the Theme Selector and Quick Navigation.
 
-![](https://i58.servimg.com/u/f58/18/21/41/30/plugin10.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/plugin10.png)](https://i58.servimg.com/u/f58/18/21/41/30/plugin10.png)
 
 Currently Plugin Management offers 3 options. They are : 
 
