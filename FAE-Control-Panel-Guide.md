@@ -6,15 +6,26 @@ What is the "Forumactif Edge Control Panel" ? ( FAE CP for short ) The FAE Contr
 
 To learn more about the FAE Control Panel's features, please click any of the links below that interest you.
 
+### Founder Only Actions
+The actions below can only be used by the forum Founder.
+
 - [What does "Install" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
 - [What does "Reinstall" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
 - [What does "Uninstall" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
 - [What does "Check for updates" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 - [What does "Change language" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
+
+### Founder and Co-Admin Actions
+The actions below can be used by both the forum Founder and their Co-Administrators.
+
 - [What is "General Settings" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
 - [What is "Colors" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Colors)
 - [What is "Theme Management" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 - [What is "Plugin Management" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
+
+### Other
+General questions that don't require permissions.
+
 - [What is this "Maintenance" message for ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
 
 Got a question that's not answered here ? Let us know on the [support forum](http://fmdesign.forumotion.com/t700-forumactif-edge-support#13923) !
