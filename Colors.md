@@ -1,6 +1,6 @@
 The Colors tab becomes available once Forumactif Edge has been installed. This tab allows you to change the majority of colors for Forumactif Edge, giving you the freedom to personalize the theme however you like.
 
-![](https://i58.servimg.com/u/f58/18/21/41/30/screen13.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/screen13.png)](https://i58.servimg.com/u/f58/18/21/41/30/screen13.png)
 
 ### Changing the forum's colors
 
