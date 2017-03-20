@@ -50,4 +50,4 @@
 
 **Q : Why is the founder the only person allowed to install and update Forumactif Edge ?**
 
-**A :** Forumactif only allows the forum Founder to edit the forum templates, so this can pose a major problem if a normal admin tried to install Forumactif Edge ; only a portion of it would be installed. Co-Administrators can use the control panel, but they're only limited to the configuration section.
+**A :** Forumactif only allows the forum Founder to edit the forum templates, so this can pose a major problem if a normal admin tried to install Forumactif Edge ; only a portion of it would be installed. Co-Administrators can however use the control panel, but they're limited to the configuration section.
