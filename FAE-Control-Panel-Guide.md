@@ -1,6 +1,6 @@
 [<< Back to Home](https://github.com/SethClydesdale/forumactif-edge/wiki)
 
-![](https://i58.servimg.com/u/f58/18/21/41/30/captur15.png)
+[![](https://i58.servimg.com/u/f58/18/21/41/30/captur15.png)](https://i58.servimg.com/u/f58/18/21/41/30/captur15.png)
 
 What is the "Forumactif Edge Control Panel" ? ( FAE CP for short ) The FAE Control Panel allows you to manage many different options for Forumactif Edge, and is necessary for installing it. Once you have installed Forumactif Edge, a new section called "Configuration" will become available to you. This section contains buttons which take you to different sub-sections when clicked. These sub-sections allow you to change settings and personalize Forumactif Edge, so it's recommended that you explore each one to get the most out of this theme.
 
