@@ -6,6 +6,18 @@
 
 ***
 
+**Q : Why is the founder the only person allowed to install and update Forumactif Edge ?**
+
+**A :** Forumactif only allows the forum Founder to edit the forum templates, so this can pose a major problem if a normal admin tried to install Forumactif Edge ; only a portion of it would be installed. Co-Administrators can however use the control panel, but they're limited to the configuration section.
+
+***
+
+**Q : Is there only one theme for Forumactif Edge ?**
+
+**A :** No, Forumactif Edge has both a dark and light theme, PLUS 100+ different primary colors that you can choose from. You can easily change the forum theme via [Colors](https://github.com/SethClydesdale/forumactif-edge/wiki/Colors) or [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management) !
+
+***
+
 **Q : Why isn't Forumactif Edge in my language ?**
 
 **A :** Translations are submitted by the community -- people like yourself who are reading this right now -- which means if Forumactif Edge is not available in your language, you can help us translate it !  If a translation is not yet available for your language please [click here](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating) to learn how to submit one.
@@ -39,15 +51,3 @@
 **Q : How do I show the default mobile version provided by Forumotion ?**
 
 **A :** Please see [this article](https://github.com/SethClydesdale/forumactif-edge/wiki/Enabling-the-Mobile-Version) for enabling the default mobile version.
-
-***
-
-**Q : Is there only one theme for Forumactif Edge ?**
-
-**A :** No, Forumactif Edge has both a dark and light theme, PLUS 100+ different primary colors that you can choose from. You can easily change the forum theme via [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management) !
-
-***
-
-**Q : Why is the founder the only person allowed to install and update Forumactif Edge ?**
-
-**A :** Forumactif only allows the forum Founder to edit the forum templates, so this can pose a major problem if a normal admin tried to install Forumactif Edge ; only a portion of it would be installed. Co-Administrators can however use the control panel, but they're limited to the configuration section.
