@@ -67,7 +67,7 @@ You should be met with a [secondary confirmation message](http://i35.servimg.com
 
 After clicking "Ok" all you need to do is sit back, maybe grab a snack, and watch the installation process unfold. Once the installation reaches 100% you have successfully installed Forumactif Edge ! Congratulations and welcome to a NEW look for Forumotion !
 
-![](http://i.imgur.com/tQIWBQm.gif?1)
+[![](http://i.imgur.com/tQIWBQm.gif?1)](http://i.imgur.com/tQIWBQm.gif?1)
 _*Not actual installation speed_
 
 
