@@ -2,7 +2,7 @@
 
 Theme Management becomes available once Forumactif Edge has been installed. As its name suggests, the theme manager allows you to choose different themes and color presets for your default forum theme.
 
-![](http://i35.servimg.com/u/f35/18/21/41/30/captur25.png)
+[![](http://i35.servimg.com/u/f35/18/21/41/30/captur25.png)](http://i35.servimg.com/u/f35/18/21/41/30/captur25.png)
 
 Theme Management offers 4 different options to customize your theme. These options are : 
 
