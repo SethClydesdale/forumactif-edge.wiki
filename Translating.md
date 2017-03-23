@@ -55,8 +55,8 @@ We use a few images in Forumactif Edge, so you will also need to translate them 
 [Our Web Page](https://sethclydesdale.github.io/forumactif-edge/) showcases Forumactif Edge's finest points and is used to tell people like yourself what FAE has to offer. Providing this page in different languages will help us spread the word of Forumactif Edge even further. If you would like to help us translate our web page into other languages, then please follow the steps below.
 
 1. Open [this link](https://sethclydesdale.github.io/forumactif-edge/translate/) in a new tab to use our translation tool.
-2. Use the "Translations" column to begin translating the web page, and use the preview on the right to see how things will look.
-3. When you're done translating ( or just need a break ) copy the translated web page code from the big textarea and save it to a text document. You can paste your code back into this textarea, and click the "Update Translation" button to start off where you last left off.
+2. Use the "Translations" column to begin translating the web page, and use the preview on the right to see how things will look. [(See example)](https://i58.servimg.com/u/f58/18/45/41/65/captur27.png)
+3. When you're done translating ( or just need a break ) copy the translated web page code from [the big textarea](https://i58.servimg.com/u/f58/18/45/41/65/captur26.png) and save it to a text document. You can paste your code back into this textarea, and click the "Update Translation" button to start off where you last left off.
 4. When you're finished translating the web page, let us know by opening a topic on our forum [here](http://fmdesign.forumotion.com/f40-translations), with the following information.
 
 The title of your topic can be "Web Page **{LANGUAGE}** Translation" where **{LANGUAGE}** is the language you translated the web page into. The topic content should include the translated web page code, and any other information you want to include. When you're finished submit the topic, and wait patiently for a response from one of our developers.
