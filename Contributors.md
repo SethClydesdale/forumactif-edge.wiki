@@ -33,6 +33,7 @@ Should your name be here? Let us know!
 
 **Greek**
 - [Luffy](http://fmdesign.forumotion.com/t710-forumactif-edge-greek-translation#14037)
+- [Van-Helsing](http://fmdesign.forumotion.com/t710p25-forumactif-edge-greek-translation#29818)
 
 **Hebrew**
 - [Valoish](http://fmdesign.forumotion.com/t915-forumactif-edge-hebrew-translation-partial#18318)
