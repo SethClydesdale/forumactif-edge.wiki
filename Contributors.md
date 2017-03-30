@@ -50,6 +50,9 @@ Should your name be here? Let us know!
 **Romanian**
 - [SSYT](http://fmdesign.forumotion.com/t751-forumactif-edge-romanian-translation-partial#14953)
 
+**Russian**
+- [Ivan](http://fmdesign.forumotion.com/t1301-forumactif-edge-russian-translation#29837)
+
 **Spanish**
 - [Laura](http://fmdesign.forumotion.com/t1287-forumactif-edge-spanish-translation#29673)
 
