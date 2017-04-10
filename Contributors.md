@@ -12,49 +12,50 @@ Should your name be here? Let us know!
 ## Translators
 
 **Arabic**
-- [omarpop23](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#14583)
-- [Michael_vx](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#16746)
-- [Gin NeOs](http://fmdesign.forumotion.com/t740-forumactif-edge-arabic-translation#15919)
-- [amghidh](http://fmdesign.forumotion.com/t740p25-forumactif-edge-arabic-translation#27920)
+- [omarpop23](http://fmdesign.forumotion.com/u171)
+- [Michael_vx](http://fmdesign.forumotion.com/u55)
+- [Gin NeOs](http://fmdesign.forumotion.com/u210)
+- [amghidh](http://fmdesign.forumotion.com/u264)
 
 **Dutch**
 - [Samantha](http://fmdesign.forumotion.com/t738-forumactif-edge-dutch-translation#14469)
-- [Joost](http://fmdesign.forumotion.com/t738-forumactif-edge-dutch-translation#22579)
+- [Joost](http://fmdesign.forumotion.com/u182)
 
 **Filipino**
-- [Wilson](http://fmdesign.forumotion.com/t990-forumactif-edge-filipino-translation#20084)
+- [Wilson](http://fmdesign.forumotion.com/u121)
 
 **French**
-- [DDril](http://fmdesign.forumotion.com/t960-forumactif-edge-french-translation#19376)
+- [DDril](http://fmdesign.forumotion.com/u58)
+- [Gae](http://fmdesign.forumotion.com/u300)
 
 **German**
-- [Bigtuber](http://fmdesign.forumotion.com/t729-forumactif-edge-german-translation#14318)
-- [schiggysboard](http://fmdesign.forumotion.com/t729-forumactif-edge-german-translation#14556)
+- [Bigtuber](http://fmdesign.forumotion.com/u180)
+- [schiggysboard](http://fmdesign.forumotion.com/u54)
 
 **Greek**
-- [Luffy](http://fmdesign.forumotion.com/t710-forumactif-edge-greek-translation#14037)
-- [Van-Helsing](http://fmdesign.forumotion.com/t710p25-forumactif-edge-greek-translation#29818)
+- [Luffy](http://fmdesign.forumotion.com/u83)
+- [Van-Helsing](http://fmdesign.forumotion.com/u41)
 
 **Hebrew**
-- [Valoish](http://fmdesign.forumotion.com/t915-forumactif-edge-hebrew-translation-partial#18318)
+- [Valoish](http://fmdesign.forumotion.com/u212)
 
 **Hungarian**
-- [mimóza](http://fmdesign.forumotion.com/t1058-forumactif-edge-hungarian-translation#22398)
+- [mimóza](http://fmdesign.forumotion.com/u166)
 
 **Italian**
-- [Teo!](http://fmdesign.forumotion.com/t779-forumotion-edge-italian-translation-partial#15672)
+- [Teo!](http://fmdesign.forumotion.com/u218)
 
 **Portuguese**
-- [Harleen](http://fmdesign.forumotion.com/t1141-forumactif-edge-portuguese-translation-brazilian#27123)
+- [Harleen](http://fmdesign.forumotion.com/u241)
 
 **Romanian**
-- [SSYT](http://fmdesign.forumotion.com/t751-forumactif-edge-romanian-translation-partial#14953)
+- [SSYT](https://imgfast.net/users/2516/46/95/34/avatars/20-90.png)
 
 **Russian**
-- [Ivan](http://fmdesign.forumotion.com/t1301-forumactif-edge-russian-translation#29837)
+- [Ivan](http://fmdesign.forumotion.com/u295)
 
 **Spanish**
-- [Laura](http://fmdesign.forumotion.com/t1287-forumactif-edge-spanish-translation#29673)
+- [Laura](http://fmdesign.forumotion.com/u289)
 
 **Vietnamese**
-- [Lorem](http://fmdesign.forumotion.com/t988-forumactif-edge-vietnamese-translation#19997)
+- [Lorem](http://fmdesign.forumotion.com/u188)
