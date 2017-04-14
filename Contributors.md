@@ -44,6 +44,7 @@ Should your name be here? Let us know!
 
 ### Italian
 - [Teo!](http://fmdesign.forumotion.com/u218)
+- [Niko!](http://fmdesign.forumotion.com/u43)
 
 ### Portuguese
 - [Harleen](http://fmdesign.forumotion.com/u241)
