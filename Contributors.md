@@ -11,51 +11,51 @@ Should your name be here? Let us know!
 
 ## Translators
 
-**Arabic**
+### Arabic
 - [omarpop23](http://fmdesign.forumotion.com/u171)
 - [Michael_vx](http://fmdesign.forumotion.com/u55)
 - [Gin NeOs](http://fmdesign.forumotion.com/u210)
 - [amghidh](http://fmdesign.forumotion.com/u264)
 
-**Dutch**
+### Dutch
 - [Samantha](http://fmdesign.forumotion.com/t738-forumactif-edge-dutch-translation#14469)
 - [Joost](http://fmdesign.forumotion.com/u182)
 
-**Filipino**
+### Filipino
 - [Wilson](http://fmdesign.forumotion.com/u121)
 
-**French**
+### French
 - [DDril](http://fmdesign.forumotion.com/u58)
 - [Gae](http://fmdesign.forumotion.com/u300)
 
-**German**
+### German
 - [Bigtuber](http://fmdesign.forumotion.com/u180)
 - [schiggysboard](http://fmdesign.forumotion.com/u54)
 
-**Greek**
+### Greek
 - [Luffy](http://fmdesign.forumotion.com/u83)
 - [Van-Helsing](http://fmdesign.forumotion.com/u41)
 
-**Hebrew**
+### Hebrew
 - [Valoish](http://fmdesign.forumotion.com/u212)
 
-**Hungarian**
+### Hungarian
 - [mimóza](http://fmdesign.forumotion.com/u166)
 
-**Italian**
+### Italian
 - [Teo!](http://fmdesign.forumotion.com/u218)
 
-**Portuguese**
+### Portuguese
 - [Harleen](http://fmdesign.forumotion.com/u241)
 
-**Romanian**
+### Romanian
 - [SSYT](https://imgfast.net/users/2516/46/95/34/avatars/20-90.png)
 
-**Russian**
+### Russian
 - [Ivan](http://fmdesign.forumotion.com/u295)
 
-**Spanish**
+### Spanish
 - [Laura](http://fmdesign.forumotion.com/u289)
 
-**Vietnamese**
+### Vietnamese
 - [Lorem](http://fmdesign.forumotion.com/u188)
