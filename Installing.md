@@ -54,7 +54,7 @@ Fill in the form as follows : _[(See Image)](http://i35.servimg.com/u/f35/18/45/
 
 **Use this page as homepage ? :** No
 
-**Page Content :** Last but not least you need to copy the contents from [installer.html](https://github.com/SethClydesdale/forumactif-edge/blob/master/installer.html) and paste them as this new HTML page's page content.
+**Page Content :** Last but not least you need to copy the contents from [installer.html](https://raw.githubusercontent.com/SethClydesdale/forumactif-edge/master/installer.html) and paste them as this new HTML page's page content.
 
 Once you've completed these steps click the submit button and proceed to the next section.
 
@@ -80,5 +80,6 @@ Once the installation has completed, the full functionality of the FAE Control P
 - [Checking for updates](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 - [Translating](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 - [General Settings](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
+- [Colors](https://github.com/SethClydesdale/forumactif-edge/wiki/Colors)
 - [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 - [Plugin Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
