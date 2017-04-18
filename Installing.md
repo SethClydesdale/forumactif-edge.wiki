@@ -61,7 +61,7 @@ Once you've completed these steps click the submit button and proceed to the nex
 
 ## Installing Forumactif Edge
 
-Now that you have the FAE Control Panel installed, you can begin the installation process for Forumactif Edge. To get to the control panel click the [small magnifying glass](http://i35.servimg.com/u/f35/18/45/41/65/html-p11.png) on your newly created HTML page. Once you're in your control panel, click the ["Install"](http://i35.servimg.com/u/f35/18/45/41/65/instal10.png) button to begin the installation process. 
+Now that you have the FAE Control Panel installed, you can begin the installation process for Forumactif Edge. To get to the control panel click the [small eyeball icon](https://i58.servimg.com/u/f58/18/45/41/65/captur31.png) on your newly created HTML page. Once you're in your control panel, click the ["Install"](http://i35.servimg.com/u/f35/18/45/41/65/instal10.png) button to begin the installation process. 
 
 You should be met with a [secondary confirmation message](http://i35.servimg.com/u/f35/18/45/41/65/instal11.png) ; this will be your last chance to go back and backup any files you want to keep. If you backed up everything you wanted to, click the "Ok" button to begin the installation, otherwise click "Cancel" if you have unfinished business to clean up before installing FAE. 
 
