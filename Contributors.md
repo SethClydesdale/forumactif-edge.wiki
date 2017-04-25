@@ -44,6 +44,7 @@ Should your name be here? Let us know!
 
 ### Italian
 - [Teo!](http://fmdesign.forumotion.com/u218)
+- [MattiaDes](https://github.com/MattiaDes)
 - [Niko!](http://fmdesign.forumotion.com/u43)
 
 ### Portuguese
