@@ -27,6 +27,7 @@ Should your name be here? Let us know!
 ### French
 - [DDril](http://fmdesign.forumotion.com/u58)
 - [Gae](http://fmdesign.forumotion.com/u300)
+- [Milouze14](http://fmdesign.forumotion.com/u261)
 
 ### German
 - [Bigtuber](http://fmdesign.forumotion.com/u180)
