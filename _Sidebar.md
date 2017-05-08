@@ -22,3 +22,5 @@
 - [Features](https://github.com/SethClydesdale/forumactif-edge/wiki/Features)
 - [Themes](https://github.com/SethClydesdale/forumactif-edge/wiki/Themes)
 - [Maintenance](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
+
+[**Language**](https://github.com/SethClydesdale/forumactif-edge/wiki/Select-Language)
