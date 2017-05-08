@@ -1,6 +1,6 @@
-#### [Forumactif Edge - Home](https://github.com/SethClydesdale/forumactif-edge/wiki)
+:house: [**Home**](https://github.com/SethClydesdale/forumactif-edge/wiki)
 
-[**FAE Control Panel - Guide**](https://github.com/SethClydesdale/forumactif-edge/wiki/FAE-Control-Panel-Guide)
+:hammer_and_wrench: [**FAE Control Panel - Guide**](https://github.com/SethClydesdale/forumactif-edge/wiki/FAE-Control-Panel-Guide)
 - [Installing](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
 - [Reinstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
 - [Uninstalling](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
@@ -11,16 +11,16 @@
 - [Theme Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 - [Plugin Management](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
 
-**Community**
+:busts_in_silhouette: **Community**
 - [Support and Discussion](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
 - [How to Contribute](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
 - [Contributors](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributors)
 - [FAQ](https://github.com/SethClydesdale/forumactif-edge/wiki/Frequently-Asked-Questions)
 
-**Other**
+:file_folder: **Other**
 - [Website](https://sethclydesdale.github.io/forumactif-edge/)
 - [Features](https://github.com/SethClydesdale/forumactif-edge/wiki/Features)
 - [Themes](https://github.com/SethClydesdale/forumactif-edge/wiki/Themes)
 - [Maintenance](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
 
-[**Select Language**](https://github.com/SethClydesdale/forumactif-edge/wiki/Select-Language)
+:abc: [**Select Language**](https://github.com/SethClydesdale/forumactif-edge/wiki/Select-Language)
