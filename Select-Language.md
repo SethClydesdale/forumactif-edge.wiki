@@ -1,0 +1,1 @@
+- [English](https://github.com/SethClydesdale/forumactif-edge/wiki)
