@@ -43,6 +43,9 @@ Should your name be here? Let us know!
 ### Hungarian
 - [mimóza](http://fmdesign.forumotion.com/u166)
 
+### Indonesian
+- [rizamuharram](https://github.com/rizamuharram)
+
 ### Italian
 - [Teo!](http://fmdesign.forumotion.com/u218)
 - [MattiaDes](https://github.com/MattiaDes)
