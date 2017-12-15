@@ -12,7 +12,4 @@ This message is only to notify you that changes are currently in progress, just 
 
 If you have any questions about the maintenance feel free to reach our team at one of the following links.
 
-- [Support Forum](http://fmdesign.forumotion.com/f30-forumactif-edge)
-- [Github Issues](https://github.com/SethClydesdale/forumactif-edge/issues)
-- [Twitter](https://twitter.com/sethc1995)
-- Email : forumactifedge@gmail.com
+- [Github Issues](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
