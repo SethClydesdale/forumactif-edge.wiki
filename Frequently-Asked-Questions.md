@@ -2,7 +2,7 @@
 
 **Q : Is the installation safe ? Does it collect any data ?**
 
-**A :** Yes the installation is safe, there's nothing to worry about ! Forumactif Edge collects no data during or after the installation. We're completely transparent, if you have any doubts feel free to review our source code or [contact us](http://fmdesign.forumotion.com/t702-forumactif-edge-installation-questions#13928) to answer your questions !
+**A :** Yes the installation is safe, there's nothing to worry about ! Forumactif Edge collects no data during or after the installation. We're completely transparent, if you have any doubts feel free to review our source code or contact us by [opening a new issue](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion) and we'll answer your questions !
 
 ***
 
