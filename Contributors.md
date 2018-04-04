@@ -30,7 +30,7 @@ Should your name be here? Let us know!
 - [Milouze14](http://fmdesign.forumotion.com/u261)
 
 ### German
-- [Bigtuber](http://fmdesign.forumotion.com/u180)
+- [Bigtuber](https://github.com/Bigtuber)
 - [schiggysboard](http://fmdesign.forumotion.com/u54)
 
 ### Greek
@@ -52,10 +52,10 @@ Should your name be here? Let us know!
 - [Niko!](http://fmdesign.forumotion.com/u43)
 
 ### Portuguese
-- [Harleen](http://fmdesign.forumotion.com/u241)
+- [Harleen](https://github.com/harleenq)
 
 ### Romanian
-- [SSYT](https://imgfast.net/users/2516/46/95/34/avatars/20-90.png)
+- [SSYT](https://github.com/SSYT)
 
 ### Russian
 - [Ivan](http://fmdesign.forumotion.com/u295)
