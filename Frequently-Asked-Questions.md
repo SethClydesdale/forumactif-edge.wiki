@@ -51,3 +51,9 @@
 **Q : How do I show the default mobile version provided by Forumotion ?**
 
 **A :** Please see [this article](https://github.com/SethClydesdale/forumactif-edge/wiki/Enabling-the-Mobile-Version) for enabling the default mobile version.
+
+***
+
+**Q : How do I disable the widget side menu ?**
+
+** A :** Please see [this article](https://github.com/SethClydesdale/forumactif-edge/wiki/How-to-Disable-the-Widget-Side-Menu) if you want to show the widgets in their default state.
