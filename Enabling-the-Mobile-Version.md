@@ -6,7 +6,8 @@ To enable the mobile version provided by Forumotion, go to **Admin Panel > Displ
 Find the following snippet of code :
 ```html
   <script type="text/javascript">(function() {
-    window.location.href = _userdata.page_desktop;
+    my_setcookie('_mobile_version', '0', true);
+    window.location.reload();
   }());</script>
 ```
 
