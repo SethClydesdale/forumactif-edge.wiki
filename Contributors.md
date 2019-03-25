@@ -58,7 +58,7 @@ Should your name be here? Let us know!
 - [SSYT](https://github.com/SSYT)
 
 ### Russian
-- [Ivan](http://fmdesign.forumotion.com/u295)
+- [Ivan](http://fmdesign.forumotion.com/u295) / [Ivan Ivanov](https://help.forumotion.com/u105363)
 
 ### Spanish
 - [Laura](http://fmdesign.forumotion.com/u289)
