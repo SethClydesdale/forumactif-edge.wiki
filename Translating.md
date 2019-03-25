@@ -55,6 +55,8 @@ We use a few images in Forumactif Edge, so you will also need to translate them 
 
 The title of your topic can be "FAE Web Page - **{LANGUAGE}** Translation" where **{LANGUAGE}** is the language you translated the web page into. The topic content should include the translated web page code, and any other information you want to include. When you're finished submit the topic, and wait patiently for a response from one of our developers.
 
+**NOTE:** You can send your translations to [Ange Tuteur](https://help.forumotion.com/privmsg?mode=post&u=88576) on the English Support forum of Forumotion as well.
+
 ## Translating our Wiki
 Visit the following link for information on translating our wiki.
 
