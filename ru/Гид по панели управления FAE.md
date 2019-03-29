@@ -9,23 +9,23 @@
 ### Действия только основателя
 Перечисленные ниже действия могут быть выполнены только основателем форума.
  
-- [Что делает кнопка «Установить»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Installing)
-- [Что делает кнопка «Переустановить»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Reinstalling)
-- [Что делает кнопка «Удалить»](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Uninstalling)
-- [Что делает кнопка «Проверить обновления»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Checking-for-updates)
-- [Что делает кнопка «Смена языка»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Translating)
+- [Что делает кнопка «Установить»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
+- [Что делает кнопка «Переустановить»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
+- [Что делает кнопка «Удалить»](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
+- [Что делает кнопка «Проверить обновления»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
+- [Что делает кнопка «Смена языка»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
  
 ### Действия основателя и администратора
 Перечисленные ниже действия могут быть выполнены как основателем форума, так и его администраторами.
  
-- [Зачем нужна кнопка «Основные настройки»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Основные-настройки)
-- [Зачем нужна кнопка «Цвета»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Цвета)
-- [Зачем нужна кнопка «Управление темами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Управление-темами)
-- [Зачем нужна кнопка «Управление плагинами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Управление-плагинами)
+- [Зачем нужна кнопка «Основные настройки»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Основные-настройки)
+- [Зачем нужна кнопка «Цвета»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Цвета)
+- [Зачем нужна кнопка «Управление темами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Управление-темами)
+- [Зачем нужна кнопка «Управление плагинами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Управление-плагинами)
  
 ### Другое
 Основные вопросы, которые не требуют ответов.
  
-- [Для чего сообщение «Техническое обслуживание»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Техническое-обслуживавние)
+- [Для чего сообщение «Техническое обслуживание»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Техническое-обслуживавние)
  
-Есть вопрос, на который здесь нет ответа? Задайте его через «[Issues](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Поддержка-и-обсуждение)»!
+Есть вопрос, на который здесь нет ответа? Задайте его через «[Issues](https://github.com/SethClydesdale/forumactif-edge/wiki/Поддержка-и-обсуждение)»!
